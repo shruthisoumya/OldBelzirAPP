@@ -1,0 +1,14 @@
+/* FULL APP LAYOUT */
+.layout {
+  display: flex;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  min-height: 100vh;
+
+  position: relative;   /* ✅ important */
+  z-index: 1;
+}
